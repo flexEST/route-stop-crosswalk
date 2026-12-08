@@ -1,0 +1,5 @@
+stop_id	parent_id	direction
+Central-Hub		*
+Hub-A	Central-Hub	0
+Hub-B	Central-Hub	1
+Museum		*

@@ -1,0 +1,5 @@
+trip_id	sequence	stop_id	direction
+Green-back	10	Museum	1
+Green-back	20	C-south	1
+Green-out	10	C-north	0
+Green-out	20	Museum	0

@@ -1,0 +1,6 @@
+stop_id	parent_id	direction
+Central		*
+C-north	Central	0
+C-south	Central	1
+Museum		*
+Old-Depot		*
